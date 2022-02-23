@@ -7,6 +7,6 @@ Lets you Add/Remove covers from your .cbz files
 
 Lets you rename your .cbz file to include volume number or add it to ComicInfo.xml inside .cbz
 
-## [Manga Tagger](https://github.com/ThePromidius/Manga-Manager/wiki/Metadata-Manager)
+## [Metadata Manager](https://github.com/ThePromidius/Manga-Manager/wiki/Metadata-Manager)
 
 Its a metadata editor. Fast and bulk edit are some of it's features
