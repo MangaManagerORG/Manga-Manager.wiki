@@ -4,7 +4,7 @@
 3. Select if you want to overwrite or not.<br>
 
 ## UI buttons
-*** 
+
 **`Select covers`**
 
 This opens a dialog window where you can select the images you want to save to the .cbz files
