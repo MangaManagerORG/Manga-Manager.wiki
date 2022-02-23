@@ -1,5 +1,5 @@
 Currently there's the following tools inside Manga-Manager:
-## Cover Manager
+## [Cover Manager](https://github.com/ThePromidius/Manga-Manager/wiki/Cover-Manager)
 
 Lets you Add/Remove covers from your .cbz files
 
