@@ -1,5 +1,4 @@
-No info yet
-# How it works
+# How to use
 
 ## Modify metadata
 
