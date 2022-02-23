@@ -35,4 +35,4 @@ They will be added to the queue and will be marked with a recycle bin image that
 4. Wait
 
 
- Recover covers
+# Recover covers
