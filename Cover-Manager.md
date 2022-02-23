@@ -31,11 +31,11 @@ They will be added to the queue and will be marked with a recycle bin image that
 # How I personally use this tool:
 
 1. I delete all covers that i don't want
-2. Refresh kavita and delete again if needed
+2. Refresh covers and delete again if needed
 3. Load covers from the downloaded cover images
 4. Setting: Enable auto open CBZ
 5. Select first CBZ/chapter from a volume and apply the cover
 6. Repeat #5 for each volume
 7. Process
-8. Refresh images in kavita.
+8. Refresh covers.
 9. Change to Volume Manager if not done earlier
