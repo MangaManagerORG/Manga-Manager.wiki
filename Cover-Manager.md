@@ -17,15 +17,6 @@ If there is already an image named that, it will be renamed to OldCover_0000.ext
 ~~~~
 
 
-
-##### How I personally use this tool:
-
-The first thing I do is locate the cover images I am going to use. And name them after the volume they are from
-
-Then i press 'Delete cover' and proceed to select all images whom i want their cover removed.
-
-After that I click the button to select
-
 # Delete covers
 
 1. After opening the tool click `Delete Covers`
@@ -36,3 +27,15 @@ They will be added to the queue and will be marked with a recycle bin image that
 
 
 # Recover covers
+
+# How I personally use this tool:
+
+1. I delete all covers that i don't want
+2. Refresh kavita and delete again if needed
+3. Load covers from the downloaded cover images
+4. Setting: Enable auto open CBZ
+5. Select first CBZ/chapter from a volume and apply the cover
+6. Repeat #5 for each volume
+7. Process
+8. Refresh images in kavita.
+9. Change to Volume Manager if not done earlier
