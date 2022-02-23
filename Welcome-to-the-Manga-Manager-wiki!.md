@@ -1,5 +1,3 @@
-# Welcome to the Manga-Manager wiki!
-
 Currently there's the following tools inside Manga-Manager:
 ## Cover Manager
 
