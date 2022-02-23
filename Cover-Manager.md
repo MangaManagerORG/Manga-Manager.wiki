@@ -48,7 +48,7 @@ The queue will be cleaned after processing
 
 This clears the queue
 
-## Delete covers
+# Delete covers
 
 1. After opening the tool click `Delete Covers`
 2. Select the .cbz that you want to remove the cover. 
