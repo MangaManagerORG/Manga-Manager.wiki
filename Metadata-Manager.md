@@ -1,3 +1,5 @@
+Note: The UI will be reworked to be better looking.
+
 # How to use
 
 The fields that you have modified will be highlighted in a light blue border.
