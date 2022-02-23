@@ -1,11 +1,13 @@
-# Set covers
+# How to use
+
+## Set covers
 1. Run script
 2. Select all covers you want to apply<br>
 3. Select if you want to overwrite or not.<br>
 
 
 
-# Delete covers
+## Delete covers
 
 1. After opening the tool click `Delete Covers`
 2. Select the .cbz that you want to remove the cover. 
@@ -14,7 +16,7 @@ They will be added to the queue and will be marked with a recycle bin image that
 4. Wait
 
 
-# Recover covers
+## Recover covers
 
 The changes are always backed up. 
 
