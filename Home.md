@@ -3,10 +3,10 @@ Currently there's the following tools inside Manga-Manager:
 
 Lets you Add/Remove covers from your .cbz files
 
-## Volume Manager
+## [Volume Manager](https://github.com/ThePromidius/Manga-Manager/wiki/Volume-Manager)
 
 Lets you rename your .cbz file to include volume number or add it to ComicInfo.xml inside .cbz
 
-## Manga Tagger
+## [Manga Tagger](https://github.com/ThePromidius/Manga-Manager/wiki/Metadata-Manager]
 
-Its a metadata editor. Fast and bulk edit is one of it's features
+Its a metadata editor. Fast and bulk edit are some of it's features
