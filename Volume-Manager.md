@@ -13,13 +13,16 @@
 
 This will increase the volume number in the entry box automatically after processing. 
 
+
 **Open File selector dialog after processing**
 
-This will ask you to select files to apply the volume number change after processing. Recommended to have `Auto increase volume` setting enabled.
+This will ask you to select files to apply the volume number change after processing.<br/>Recommended to have `Auto increase volume` setting enabled.
+
 
 **Automatic preview**
 
 This will show the changes after selecting the files. No need to click preview unless volume number is changed manually
+
 
 **Add volume number to ComicInfo**
 
