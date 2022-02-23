@@ -17,10 +17,12 @@ The fields that you have modified will be highlighted in a light blue border.
 
 # Conflicts
 
-Conflicts occur when multiple files are opened and one do not have the same content.
+Conflicts occur when multiple files are opened and a field doesn't match between files.
 
 They will be highlighted with an orange border.
 
-Modifying this field will cause that the new value will be overwritten in all files.
+**Modifying this field will cause that the new value will be overwritten in all files.**
+
+If they are not modified, when saving, the original value will be kept.
 
 Modifying `Chapter` or `Volume` is not suggested. For volume its better to use [Volume Manager](https://github.com/ThePromidius/Manga-Manager/wiki/Volume-Manager#settings) with the option to only modify ComicInfo, not rename enabled.
