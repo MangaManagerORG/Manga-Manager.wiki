@@ -1,3 +1,6 @@
+# Get Started
+
+# Available tools
 Currently there's the following tools inside Manga-Manager:
 ## [Cover Manager](https://github.com/ThePromidius/Manga-Manager/wiki/Cover-Manager)
 
