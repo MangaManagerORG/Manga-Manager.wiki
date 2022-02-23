@@ -5,17 +5,13 @@
 
 ## Overwrite: YES
 
-~~~~
-This will search for the first image and will back it up as OldCover_001.ext.bk and delete it
+This will search for the first image and will back it up as OldCover_001.ext.bak and delete it
 Then, the script will create a file named 000000.ext with the new cover
-~~~~
 
 ## Overwrite: NO
-~~~~
-This will create a file named 000000.ext.
-If there is already an image named that, it will be renamed to OldCover_0000.ext.bk 
-~~~~
 
+This will create a file named 00000.ext.
+If there is already an image named that, it will be renamed to OldCover_0000.ext.bak 
 
 # Delete covers
 
