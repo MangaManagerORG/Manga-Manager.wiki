@@ -30,7 +30,7 @@ If they are not modified, when saving, the original value will be kept.
 
 Modifying `Chapter` or `Volume` is not suggested. For volume its better to use [Volume Manager](https://github.com/ThePromidius/Manga-Manager/wiki/Volume-Manager#settings) with the option to only modify ComicInfo, not rename enabled.
 
-# COPY command - CLI
+# CLI - Copy command
 
 ## Usage
 
