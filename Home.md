@@ -18,6 +18,6 @@ Its a metadata editor. Fast and bulk edit are some of it's features
 
 This tool extract the images from a EPUB file and groups them in a CBZ file.
 
-[WEBP Converter](https://github.com/ThePromidius/Manga-Manager/wiki/WEBP-Converter)
+## [WEBP Converter](https://github.com/ThePromidius/Manga-Manager/wiki/WEBP-Converter)
 
 This tool converts the images inside zip-like archives to webp format.
