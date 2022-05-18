@@ -11,7 +11,6 @@ options:
   -h, --help   show this help message and exit
   -d, --debug  Print lots of debugging statements
   -r           Select recursive files
-PS I:\Mi unidad\Programacion\Python\Man
 ```
 
 # GUI mode
