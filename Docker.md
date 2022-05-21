@@ -1,5 +1,3 @@
-## Docker
-
 This suite of applications can be run using Docker!
 In the repo's root you can find a docker-compose.yml to use or derive
 your docker run command from. Truly essential is to expose
