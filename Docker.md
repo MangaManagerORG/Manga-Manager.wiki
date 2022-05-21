@@ -1,12 +1,10 @@
 This suite of applications can be run using Docker!
-In the repo's root you can find a docker-compose.yml to use or derive
-your docker run command from. Truly essential is to expose
-port `3000` and map the volumes for `/manga` and `/covers`. If you want persistent
-environment settings for the Desktop Environment also map `/config`.
+The only configuration needed id to map the volumes for `/manga` and `/covers`.
 
 The stable releases are built from the master branch of this repo,
 nightlies are built from the develop branch.
 
+The following is the template to run the container.
 ## docker-compose.yml
 **Important**: This is just a template. Modify the values accordingly.
 The lines prefixed by `#` are comments and not executed.
@@ -25,7 +23,7 @@ version: "3.4"
 
 services:
   manga-manager:
-    image: thepromidius/manga-manager:nightly
+    image: thepromidius/manga-manager:latest
     ports:
       # Web UI
       - "3000:3000"
