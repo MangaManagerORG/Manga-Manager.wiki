@@ -88,7 +88,7 @@ The queue will be cleaned after processing
 This clears the queue
 
 *** 
-**`Clear`**
+**`Download Cover`**
 
 [Download covers](Cover-Manager#download-covers)
 
