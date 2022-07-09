@@ -16,7 +16,14 @@ The fields that you have modified will be highlighted in a light blue border.
 1. Run script
 2. Select Metadata Manager
 3. Use `Open` button to select files you want to remove ComicInfo.xml
-4. Press `RemoveComicInfo.xml`
+4. Press `Remove ComicInfo` button
+
+### Recover ComicInfo.xml
+1. 
+2. Run script
+3. Select Metadata Manager
+4. Use `Open` button to select files you want to remove ComicInfo.xml
+5. Press `Recover Comicinfo` button
 
 ### Global Add/Remove
 
