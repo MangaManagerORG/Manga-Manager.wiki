@@ -32,6 +32,16 @@ They will be added to the queue and will be marked with a green rounded arrow im
 3. Click process
 4. Wait
 
+## Download covers
+
+This will prompt a window where you can enter a series URL from mangadex.
+
+This will download all volume covers from a serie
+
+A folder per series will be created in the default cover folder set in the settings.json
+
+You can change the folder where the series folder will be created
+
 # UI buttons
 
 **`Select covers`**
@@ -76,6 +86,11 @@ The queue will be cleaned after processing
 **`Clear`**
 
 This clears the queue
+
+*** 
+**`Clear`**
+
+[Download covers](download-covers)
 
 # Settings
 
