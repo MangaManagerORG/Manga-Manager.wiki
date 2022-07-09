@@ -18,6 +18,24 @@ The fields that you have modified will be highlighted in a light blue border.
 3. Use `Open` button to select files you want to remove ComicInfo.xml
 4. Press `RemoveComicInfo.xml`
 
+### Global Add/Remove
+
+You can remove a single genre/tag from all files.
+You can remove multiple genre/tag from all files separating each item with a coma
+
+example:
+remove:
+`adventure, comedy`
+will remove the genre adventure and comedy from all the files if present
+
+example:
+add:
+`adventure, comedy`
+will append the genre adventure and comedy to all the files
+<br/>
+If the tag/genre is already present it won't be added
+
+
 ## Conflicts
 
 Conflicts occur when multiple files are opened and a field doesn't match between files.
