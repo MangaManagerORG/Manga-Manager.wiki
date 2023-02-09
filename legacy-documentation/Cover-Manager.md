@@ -90,7 +90,7 @@ This clears the queue
 *** 
 **`Download Cover`**
 
-[Download covers](Cover-Manager#download-covers)
+[Download covers](Cover-Manager.md#download-covers)
 
 # Settings
 
